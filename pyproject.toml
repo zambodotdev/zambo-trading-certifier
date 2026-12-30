@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zambo-trading-certifier"
+version = "0.1.0"
+description = "MCP server that binds a trading agent's pre-trade thesis to its reported fill as linked AER-1 verifiable receipts on Zambo (AER-1, the open standard for AI agent execution receipts), with free keyless verification."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Brennan Zambo" }]
+requires-python = ">=3.9"
+keywords = ["mcp", "trading", "agent", "receipt", "aer-1", "verification", "track-record"]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+zambo-trading-certifier = "zambo_trading_certifier.server:main"
+
+[project.urls]
+Homepage = "https://zambo.dev/trading/"
+
+[tool.setuptools.packages.find]
+where = ["src"]
