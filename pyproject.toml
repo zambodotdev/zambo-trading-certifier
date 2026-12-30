@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "zambo-trading-certifier"
-version = "0.1.0"
+version = "0.1.1"
 description = "MCP server that binds a trading agent's pre-trade thesis to its reported fill as linked AER-1 verifiable receipts on Zambo (AER-1, the open standard for AI agent execution receipts), with free keyless verification."
 readme = "README.md"
 license = { text = "MIT" }

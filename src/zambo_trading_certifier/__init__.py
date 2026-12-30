@@ -8,4 +8,4 @@ not changed since it was saved. It does not prove the trade happened;
 fills reconcile at the broker or on-chain.
 """
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"

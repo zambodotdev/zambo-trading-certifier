@@ -109,7 +109,7 @@ class CertifierOptions:
 
     endpoint: Optional[str] = None
     zambo_key: Optional[str] = None
-    timeout_s: float = 30.0
+    timeout_s: float = 90.0
     # Injectable transport for tests: (url, body_bytes, headers, timeout_s)
     # returning an object with .status, .headers (with .get), and .read().
     opener: Optional[Callable[..., Any]] = field(default=None, repr=False)
@@ -209,7 +209,7 @@ class ZamboWriteClient:
         opener = options.opener or _default_opener
         headers = {
             "Content-Type": "application/json",
-            "Accept": "application/json, text/event-stream",
+            "Accept": "application/json",
         }
         if self._session_header:
             headers["Mcp-Session-Id"] = self._session_header
@@ -259,7 +259,7 @@ class ZamboWriteClient:
                         "capabilities": {},
                         "clientInfo": {
                             "name": "zambo-trading-certifier",
-                            "version": "0.1.0",
+                            "version": "0.1.1",
                         },
                     },
                 },

@@ -1,5 +1,7 @@
 # zambo-trading-certifier
 
+mcp-name: dev.zambo/zambo-trading-certifier
+
 An MCP server that binds a trading agent's **pre-trade thesis** to its
 **reported fill** in one AER-1 receipt chain on [Zambo](https://zambo.dev),
 and verifies any such record **free, with no key**.

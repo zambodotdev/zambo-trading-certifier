@@ -219,7 +219,7 @@ def certify(
         "packet": PACKET_KIND,
         "version": PACKET_VERSION,
         "standard": "AER-1, the open standard for AI agent execution receipts",
-        "created_by": "zambo-trading-certifier 0.1.0",
+        "created_by": "zambo-trading-certifier 0.1.1",
         "created_at": stamp,
         "thesis": {**thesis, **written["thesis"]},
         "fill": {**fill, **written["fill"]},

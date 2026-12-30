@@ -27,7 +27,7 @@ from .verify import (
 )
 
 SERVER_NAME = "zambo-trading-certifier"
-SERVER_VERSION = "0.1.0"
+SERVER_VERSION = "0.1.1"
 PROTOCOL_VERSION = "2025-03-26"
 
 CERTIFY_DESCRIPTION = (
